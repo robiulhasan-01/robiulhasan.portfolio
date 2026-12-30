@@ -1,150 +1,384 @@
-# Robiul Hasan Rayhan — Developer Portfolio
+# ROBIUL HASAN RAYHAN
 
-A premium, terminal-inspired developer portfolio built with **HTML5, CSS3 and vanilla JavaScript (ES6+)**. No frameworks, no build step.
+### Aspiring Software Developer | Full-Stack Developer in Progress
 
-## Run it
+\<p align="center">
+&#x20; Building modern, functional and user-friendly digital experiences.
+\</p>
 
-1. Make sure both images exist at these exact paths (do not rename them):
-   - `assets/robiul.png` — profile photo (hero + about)
-   - `assets/templogo.png` — logo (navbar, footer, favicon)
-2. Open `index.html` in a browser, or serve the folder:
-
-```bash
-cd portfolio
-python3 -m http.server 8080
-# then open http://localhost:8080
-```
-
-If an image is missing, the page shows a red dashed box naming the missing file (and logs a console warning). It never substitutes another image.
-
-## Structure
-
-```
-portfolio/
-├── index.html
-├── css/
-│   ├── style.css        # design tokens, components, animations
-│   └── responsive.css   # breakpoints, mobile nav
-├── js/
-│   ├── main.js          # nav, active link, GitHub data, asset checks
-│   └── animations.js    # loader, typing, scroll reveal, cursor
-├── assets/
-│   ├── robiul.png
-│   └── templogo.png
-└── README.md
-```
-
-## Features
-
-- Sticky blurred navbar, smooth scroll, active-section indicator, accessible mobile menu
-- Terminal-style hero with typing animation, profile photo frame and floating code cards
-- About section with a code-editor panel
-- Technology dashboard: five category cards, official Devicon icons, no fake percentages
-- Six project cards (CSS Grid) with only verified links; others show "Coming Soon"
-- GitHub section: live stats and top languages from the public GitHub API, contribution graph and streak images, graceful fallbacks
-- Learning roadmap (no invented progress numbers)
-- Contact section with social links only
-- Loader, scroll reveal, optional desktop-only cursor, `prefers-reduced-motion` support
-- SEO title/description, Open Graph tags, favicon, semantic HTML, focus states, skip link
-
-## External services (need internet; nothing to configure)
-
-| Service | Used for | Fallback |
-|---|---|---|
-| Google Fonts | Inter, JetBrains Mono | system fonts |
-| jsDelivr / Devicon | technology icons | first-letter badge |
-| GitHub REST API | stats, top languages | "—" and a note |
-| ghchart.rshah.org | contribution graph | text message |
-| streak-stats.demolab.com | contribution streak | text message |
-
-## Things still to configure
-
-- **Open Graph image:** `og:image` uses a relative path. Set an absolute URL (e.g. `https://yourdomain.com/assets/robiul.png`) after deploying so social previews work.
-- **Contact form:** intentionally omitted. Message delivery would need a backend or an email service (EmailJS, Formspree, etc.).
-- **Project links:** ImageHarvest, Webs Kids, AdGenius AI and PlayCity show "Coming Soon". Replace those spans in `index.html` with real links when ready.
-- **GitHub API limit:** unauthenticated requests are rate-limited per IP; the fallback message appears if the limit is hit.
+\<p align="center">
+&#x20; \<a href="[https://github.com/robiulhasan-01](https://github.com/robiulhasan-01)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github)" alt="GitHub">
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/robiulhasan-01/robiulhasan.portfolio](https://github.com/robiulhasan-01/robiulhasan.portfolio)">
+&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Repository-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Repository-0A66C2?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Portfolio Repository">
+&#x20; \</a>
+\</p>
 
 ---
 
-## Backend (Express + Supabase)
+## Overview
 
-The site is now served by a small Express backend that also handles newsletter signups and stores them in Supabase.
+A premium, terminal-inspired personal developer portfolio built with **HTML5, CSS3, and Vanilla JavaScript (ES6+)**.
 
+Designed to showcase my development journey, technical skills, selected projects, and professional identity through a clean interface with a distinctive developer-focused aesthetic.
+
+The project uses a lightweight frontend architecture without any frontend framework or build tools, supported by an Express backend and Supabase integration.
+
+## Tech Stack
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,nodejs,express,supabase,git,github,vscode](https://skillicons.dev/icons?i=html,css,js,nodejs,express,supabase,git,github,vscode)" alt="Technology Stack">
+\</p>
+
+| Layer           | Technologies                    |
+| --------------- | ------------------------------- |
+| Frontend        | HTML5, CSS3, Vanilla JavaScript |
+| Backend         | Node.js, Express.js             |
+| Database        | Supabase (PostgreSQL)           |
+| Authentication  | Supabase Auth                   |
+| Version Control | Git & GitHub                    |
+| Development     | VS Code                         |
+
+---
+
+## Features
+
+### Frontend Experience
+
+- Terminal-inspired hero section with typing animation.
+- Responsive navigation with active-section indicators.
+- Sticky navbar with a blurred background.
+- Mobile-friendly navigation menu.
+- Interactive profile section with floating code elements.
+- Code-editor-inspired About section.
+- Technology dashboard with five skill categories.
+- Six featured project cards.
+- Learning roadmap section.
+- Social contact links.
+- Smooth scrolling and scroll-reveal animations.
+- Optional desktop cursor effects.
+- Accessibility support and reduced-motion preferences.
+
+### GitHub Integration
+
+- Live GitHub profile statistics.
+- Top programming languages.
+- Contribution graph.
+- Contribution streak visualization.
+- Graceful fallback when external APIs are unavailable.
+
+### Backend & Admin Dashboard
+
+- Express.js backend.
+- Supabase database integration.
+- Contact message management.
+- Admin authentication.
+- Message search and filtering.
+- Read / unread management.
+- Message folders and bulk actions.
+- Private admin notes.
+- Project management.
+- Skills management.
+- Newsletter subscriber management.
+- CSV export.
+- Login activity tracking.
+- Password management.
+
+---
+
+## Project Structure
+
+```text
+robiulhasan.portfolio/
+│
+├── assets/
+│   ├── robiul.png
+│   └── templogo.png
+│
+├── backend/
+│   ├── src/
+│   │   ├── server.js
+│   │   ├── app.js
+│   │   ├── config.js
+│   │   ├── supabase.js
+│   │   ├── validate.js
+│   │   └── admin.js
+│   │
+│   ├── scripts/
+│   ├── test/
+│   ├── .env.example
+│   └── package.json
+│
+├── css/
+│   ├── style.css
+│   ├── responsive.css
+│   └── admin.css
+│
+├── js/
+│   ├── main.js
+│   ├── animations.js
+│   ├── admin.js
+│   └── admin-theme.js
+│
+├── supabase/
+│   └── migrations/
+│
+├── index.html
+├── admin.html
+├── package-lock.json
+└── README.md
 ```
-backend/
-├── src/{server,app,config,supabase,validate}.js
-├── scripts/{check-supabase,lint}.js
-├── test/app.test.js
-├── .env.example      # copy to .env and fill in
-└── package.json
-supabase/migrations/20261128000000_create_newsletter_subscribers.sql
+
+---
+
+## Getting Started
+
+Follow these steps to run the project locally.
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/robiulhasan-01/robiulhasan.portfolio.git
 ```
 
-### Setup
+### 2. Navigate to the Project
 
-1. **Create the tables** (once): open Supabase Dashboard -> SQL Editor for project `sdrfhlvdmrqnwiniyzdc` and run, in order:
-   - `supabase/migrations/20261129000000_create_contact_messages.sql` (needed by the contact form)
-   - `supabase/migrations/20261128000000_create_newsletter_subscribers.sql` (optional, only for the `/api/newsletter/subscribe` endpoint, which the page no longer uses)
-2. **Add the publishable key:** Dashboard -> Project Settings -> API Keys -> copy the *Publishable key* (`sb_publishable_...`) into `backend/.env` as `SUPABASE_PUBLISHABLE_KEY=`. `SUPABASE_URL` is already set.
-3. Install and run:
+```bash
+cd robiulhasan.portfolio
+```
+
+### 3. Run the Frontend
+
+You can open `index.html` directly in your browser.
+
+Alternatively, use Python's local HTTP server:
+
+```bash
+python -m http.server 8080
+```
+
+Open:
+
+```text
+http://localhost:8080
+```
+
+> The full backend and admin functionality requires the Express server. Use the backend setup below for those features.
+
+---
+
+## Backend Setup
+
+The backend uses Express.js and Supabase to handle contact messages, authentication, and admin operations.
+
+### 1. Navigate to Backend
+
+```bash
+cd backend
+```
+
+### 2. Install Dependencies
+
+```bash
+npm install
+```
+
+### 3. Configure Environment Variables
+
+Create a `.env` file using the provided example:
+
+```bash
+cp .env.example .env
+```
+
+Add the required Supabase configuration:
+
+```env
+SUPABASE_URL=your_supabase_project_url
+SUPABASE_PUBLISHABLE_KEY=your_publishable_key
+```
+
+Use your own Supabase project credentials. Never commit `.env` or private credentials to GitHub.
+
+### 4. Check Supabase Connection
+
+```bash
+npm run check:supabase
+```
+
+### 5. Start the Backend
+
+```bash
+npm start
+```
+
+The backend will be available at:
+
+```text
+http://localhost:3000
+```
+
+Open the portfolio at:
+
+```text
+http://localhost:3000
+```
+
+---
+
+## Admin Dashboard
+
+The project includes a private admin dashboard for managing portfolio content and contact messages.
+
+**Dashboard URL:**
+
+```text
+http://localhost:3000/admin
+```
+
+### Dashboard Modules
+
+| Module     | Functionality                                          |
+| ---------- | ------------------------------------------------------ |
+| Overview   | Dashboard statistics, charts and recent messages       |
+| Messages   | Inbox, search, folders, bulk actions and private notes |
+| Projects   | Add, edit, reorder, hide and delete projects           |
+| Skills     | Manage skill groups and visibility                     |
+| Newsletter | Subscriber management and CSV export                   |
+| Security   | Password management and login activity                 |
+
+### Admin Configuration
+
+1. Open your Supabase Dashboard.
+2. Navigate to Authentication → Users.
+3. Create an admin user and enable Auto Confirm User.
+4. Run `supabase/RUN-ADMIN-PANEL.sql`.
+5. Run `supabase/RUN-ADMIN-PANEL-V2.sql`.
+6. Update the admin email in the SQL script if necessary.
+7. Start the backend and sign in through `/admin`.
+
+---
+
+## Database Configuration
+
+The project uses Supabase PostgreSQL with Row Level Security (RLS).
+
+Run the following SQL scripts in your Supabase SQL Editor in the specified order:
+
+1. `supabase/migrations/20261129000000_create_contact_messages.sql`
+2. `supabase/migrations/20261128000000_create_newsletter_subscribers.sql` (optional)
+3. `supabase/RUN-ADMIN-PANEL.sql`
+4. `supabase/RUN-ADMIN-PANEL-V2.sql`
+
+The database setup supports:
+
+- Contact message storage.
+- Newsletter subscriber management.
+- Admin authentication and authorization.
+- Project and skill content management.
+- Message folders and private notes.
+- Admin login activity.
+
+---
+
+## Security
+
+Security is an important part of this project.
+
+- Supabase Row Level Security (RLS) policies.
+- No service-role key required.
+- Environment variables excluded from Git.
+- Input validation and request-size limits.
+- Rate limiting for sensitive endpoints.
+- Honeypot protection against simple bots.
+- HttpOnly and SameSite authentication cookies.
+- CSRF protection for state-changing requests.
+- Generic client-facing error messages.
+- CSV formula injection protection.
+- Backend and environment files are not publicly served.
+
+---
+
+## Available Scripts
+
+Run these commands from the `backend/` directory.
+
+| Command                  | Description                                   |
+| ------------------------ | --------------------------------------------- |
+| `npm start`              | Start the production server                   |
+| `npm run dev`            | Start the development server                  |
+| `npm test`               | Run automated tests                           |
+| `npm run lint`           | Run code checks                               |
+| `npm run check:supabase` | Check Supabase connectivity and configuration |
+
+---
+
+## External Services
+
+The project uses the following external services:
+
+| Service                  | Purpose                          |
+| ------------------------ | -------------------------------- |
+| Google Fonts             | Typography                       |
+| Devicon / jsDelivr       | Technology icons                 |
+| GitHub REST API          | Profile statistics and languages |
+| ghchart.rshah.org        | Contribution graph               |
+| streak-stats.demolab.com | Contribution streak              |
+
+These integrations include fallback behavior when external services are unavailable.
+
+---
+
+## Current Development Notes
+
+Some parts of the project are still being configured or improved.
+
+- **Open Graph:** Update the `og:image` metadata with an absolute production URL after deployment.
+- **Project Links:** ImageHarvest, Webs Kids, AdGenius AI and PlayCity currently display Coming Soon until their verified destination links are configured.
+- **Email Notifications:** Contact messages are stored in Supabase, but email notifications are not configured.
+- **Newsletter:** The admin subscriber module is available; the public newsletter form is currently not active.
+- **GitHub API:** Unauthenticated requests may be rate-limited.
+
+---
+
+## Development & Testing
+
+Before deploying, run:
 
 ```bash
 cd backend
 npm install
-npm run check:supabase   # honest PASS/FAIL connectivity + table + RLS check
-npm start                # http://localhost:3000
+npm test
+npm run lint
+npm run check:supabase
 ```
 
-Other commands: `npm run lint`, `npm test`, `npm run dev`.
+Resolve any failing checks before deployment.
 
-### Security notes
+---
 
-- No secret / service-role key is used or needed. The backend uses the publishable key; Row Level Security allows the public role to **insert an email only**. It cannot read, update or delete subscribers. RLS is never disabled.
-- `backend/.env` is git-ignored. Only `.env.example` (placeholders) is committed.
-- The Express server serves only `index.html`, `css/`, `js/`, `assets/`. It never serves `backend/` or `.env`.
-- Input is validated (type, length, format), bodies are capped at 2 KB, signups are rate-limited (5 per 15 min per IP), a honeypot field catches simple bots, and duplicate emails return the same response as new ones.
-- Errors returned to the browser are generic. Logs contain error codes only, never keys or emails.
-- The Content-Security-Policy in `backend/src/app.js` allow-lists the exact external hosts the page uses. If you add a new external script, font or image host, add it there.
-- If you host the frontend separately from the backend, set `ALLOWED_ORIGINS` in `.env` and change `NEWSLETTER_ENDPOINT` in `js/main.js` to the full backend URL.
+## Future Improvements
 
-### Contact form
+Potential areas for further development:
 
-The contact section is a two-column grid: social channels on the left, a message form (email, subject, message) on the right. Messages are saved to `public.contact_messages` via `POST /api/contact`. Read them in Supabase Dashboard -> Table Editor. Email notifications are not set up.
+- Production deployment and domain configuration.
+- Email notifications for new contact messages.
+- Additional portfolio projects.
+- Further admin dashboard improvements.
+- Enhanced performance and accessibility.
+- More comprehensive automated testing.
 
-### Admin panel (`/admin`)
+---
 
-Open `http://localhost:3000/admin` (not linked from the public site, marked `noindex`).
+## Connect
 
-Features: login, message counts, All/Unread/Read tabs, search, message detail, mark read/unread, delete, "Reply by email", CSV export, mobile layout.
+\<p align="center">
+&#x20; \<a href="[https://github.com/robiulhasan-01](https://github.com/robiulhasan-01)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub">
+&#x20; \</a>
+\</p>
 
-Setup (once):
-1. Supabase Dashboard -> Authentication -> Users -> Add user -> Create new user (your email + a strong password, tick "Auto Confirm User").
-2. Run `supabase/RUN-ADMIN-PANEL.sql` in the SQL Editor of the same project (change the email near the bottom if you used a different one). The last query should return your email.
-3. Restart the server, open `/admin`, sign in.
+\<p align="center">   \<b>Built with curiosity, consistency and a passion for software development.\</b> \</p>
 
-Security: admins sign in with Supabase Auth; the backend acts as that user, and Row Level Security (`public.is_admin()`) allows only listed admins to read, update (`is_read` only) or delete messages. The public key still can only insert. No secret/service_role key is used. The session token lives in an HttpOnly, SameSite=Strict cookie (never readable by page JavaScript), state-changing calls need a custom header (CSRF), login is rate limited, message text is only rendered as text (no HTML injection), and CSV export neutralises spreadsheet formulas.
-
-Sessions last about 1 hour (Supabase's default token lifetime); sign in again after that.
-
-
-## Admin panel v2
-
-Open `http://localhost:3000/admin` (run `cd backend && npm start`). The admin uses a same-origin cookie, so open it on the Express port, not on Live Server.
-
-| Section | What it does |
-| --- | --- |
-| Overview | Counts, 30-day message chart, recent messages |
-| Messages | Folders (Inbox, Unread, Starred, Archived, Spam, Trash), search, bulk actions, private notes, Reply button, CSV export. Trash is emptied after 30 days. Keyboard: `j`/`k` move, `s` star, `e` archive, `u` read/unread, `#` trash |
-| Projects | Add, edit, reorder, hide or delete; shown in "Featured Projects" on the site |
-| Skills | Same for the skill groups under "Technologies & Tools" |
-| Newsletter | Subscriber list, search, delete, CSV export |
-| Security | Change password, login activity |
-
-**Database:** run `supabase/RUN-ADMIN-PANEL.sql` and then `supabase/RUN-ADMIN-PANEL-V2.sql` (both safe to re-run). V2 adds message folders/notes, the `projects`, `skills`, `newsletter_subscribers` and `admin_login_log` tables, and starter content copied from the original page.
-
-**How the site uses it:** `js/main.js` asks `GET /api/projects` and `GET /api/skills` (only rows with `visible = true`). If the API is unreachable, the static HTML in `index.html` stays as a fallback.
-
-**Notes**
-- Only successful sign-ins, sign-outs and password changes are logged. Logging failed attempts would need a secret key; the login rate limiter covers brute force instead.
-- The public site has no newsletter form at the moment, so the subscriber list stays empty until one is added.
-- Run `cd backend && npm install && npm test` once on your machine. `test/validate.test.js` has no dependencies; `test/admin.test.js` needs the installed packages.
+\<p align="center">   \<sub>© Robiul Hasan Rayhan. All rights reserved.\</sub> \</p>
