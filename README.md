@@ -1,12 +1,12 @@
 # 👋 Hi, I'm Robiul Hasan Rayhan
 
 <p align="center">
-  <img src="assets/readme-banner.png" width="100%" alt="Robiul Hasan Rayhan - Developer Banner">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0F172A,50:312E81,100:0F172A&text=ROBIUL%20HASAN%20RAYHAN&fontSize=38&fontColor=F8FAFC&fontAlignY=38&desc=Aspiring%20Software%20Developer%20%7C%20Full-Stack%20Developer%20in%20Progress&descSize=14&descAlignY=58&animation=fadeIn" width="100%" alt="Robiul Hasan Rayhan Developer Banner">
 </p>
 
 <p align="center">
   <a href="https://readme-typing-svg.herokuapp.com">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Aspiring+Software+Developer;Full-Stack+Developer+in+Progress;Building+Modern+Digital+Experiences;Learning+%7C+Building+%7C+Improving" alt="Typing SVG">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Aspiring+Software+Developer;Full-Stack+Developer+in+Progress;Learning+%7C+Building+%7C+Improving;Turning+Ideas+Into+Digital+Experiences" alt="Typing Animation">
   </a>
 </p>
 
@@ -20,112 +20,122 @@
 </p>
 
 <p align="center">
-  Building modern, functional and user-friendly digital experiences with clean code and thoughtful design.
+  <b>Building modern, functional and user-friendly digital experiences.</b>
 </p>
 
 ---
 
 ## 🚀 About Me
 
-I'm **Robiul Hasan Rayhan**, an aspiring software developer focused on building modern web applications and improving my software engineering skills.
+I'm **Robiul Hasan Rayhan**, an aspiring software developer passionate about programming, technology and building useful digital products.
 
-I enjoy learning new technologies, solving problems, exploring backend development and turning ideas into functional digital products.
+My goal is to become a professional software engineer by continuously learning, building projects and improving my problem-solving skills.
 
 - 💻 Interested in Full-Stack Software Development.
-- 🌐 Building responsive and interactive web experiences.
-- ⚙️ Exploring backend architecture and database integration.
-- 🧠 Continuously improving programming and problem-solving skills.
+- 🌐 Building responsive and interactive web applications.
+- ⚙️ Exploring backend development and database architecture.
+- 🐍 Learning Python and strengthening programming fundamentals.
+- 🧠 Interested in clean code, software architecture and problem solving.
 - 🎯 Working towards becoming a professional software engineer.
 
 ---
 
-## 🛠️ Technology Stack
+## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,express,supabase,postgres,git,github,vscode&theme=dark" alt="Technology Stack">
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,nodejs,express,supabase,postgres,git,github,vscode&theme=dark" alt="Technology Stack">
 </p>
 
 ### Frontend Development
-- HTML5
-- CSS3
-- JavaScript (ES6+)
+
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white">
+  <img src="https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E">
+</p>
 
 ### Backend Development
-- Node.js
-- Express.js
+
+<p>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white">
+  <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+</p>
 
 ### Database & Authentication
-- Supabase
-- PostgreSQL
-- Supabase Auth
+
+<p>
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
+  <img src="https://img.shields.io/badge/Supabase_Auth-3FCF8E?style=flat-square&logo=supabase&logoColor=white">
+</p>
 
 ### Development Tools
-- Git
-- GitHub
-- VS Code
+
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white">
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white">
+</p>
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Dashboard
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=robiulhasan-01&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Statistics">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=robiulhasan-01&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics">
   <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=robiulhasan-01&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages">
 </p>
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=robiulhasan-01&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak">
+  <img width="70%" src="https://streak-stats.demolab.com?user=robiulhasan-01&theme=tokyonight&hide_border=true" alt="GitHub Streak">
 </p>
 
 ### Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=robiulhasan-01&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution Graph">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=robiulhasan-01&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Contribution Graph">
 </p>
 
 ---
 
 ## 💼 Featured Projects
 
-### 1. ImageHarvest
-**Status:** Completed
+### 🖼️ ImageHarvest
 
-An AI-powered image generation platform with a modern user interface.
+<kbd>COMPLETED</kbd>
 
-- Modern UI/UX
-- Image generation workflow
-- Interactive frontend experience
+An AI-powered image generation platform featuring a modern user interface and interactive experience.
 
-### 2. Personal Developer Portfolio
+### 🌐 Personal Developer Portfolio
+
+<kbd>DEVELOPED</kbd>
 
 **Repository:** [robiulhasan.portfolio](https://github.com/robiulhasan-01/robiulhasan.portfolio)
 
-A terminal-inspired personal developer portfolio built using HTML, CSS, JavaScript, Node.js, Express and Supabase.
+A premium, terminal-inspired personal developer portfolio built with HTML, CSS, JavaScript, Node.js, Express.js and Supabase.
 
-**Key Features:**
-- Responsive portfolio interface
-- Interactive animations
-- GitHub API integration
-- Backend-powered contact management
-- Private admin dashboard
-- Project and skill management
-
-### 3. Other Development Projects
-
-Exploring and developing additional ideas, including educational platforms, AI-powered applications and interactive web experiences.
+**Highlights:**
+- Responsive portfolio interface.
+- Interactive animations.
+- GitHub API integration.
+- Backend-powered contact management.
+- Private admin dashboard.
+- Project and skills management.
+- Newsletter subscriber management.
 
 ---
 
-## ✨ Portfolio Features
+## ⚡ Portfolio Capabilities
 
 | Feature | Description |
 |---|---|
-| Modern UI/UX | Clean and developer-focused interface |
-| Responsive Design | Mobile, tablet and desktop support |
-| Interactive Elements | Smooth animations and interactions |
-| Backend Integration | Express.js API architecture |
+| Modern UI/UX | Developer-focused visual experience |
+| Responsive Design | Mobile, tablet and desktop |
+| Interactive Elements | Animations and interactions |
+| Backend Integration | Express.js API |
 | Database | Supabase PostgreSQL |
-| Authentication | Secure admin authentication |
+| Authentication | Admin authentication |
 | Admin Dashboard | Content and message management |
 | Security | RLS, validation and rate limiting |
 
@@ -133,14 +143,15 @@ Exploring and developing additional ideas, including educational platforms, AI-p
 
 ## 📚 Current Learning Journey
 
-My development journey is focused on strengthening programming fundamentals and gradually expanding into full-stack engineering.
+I'm continuously working on improving my programming knowledge and software development skills.
 
-- Python programming
-- Data structures and problem solving
-- JavaScript development
-- Backend engineering
-- SQL and database management
-- Full-Stack application development
+- 🐍 Python Programming
+- 📦 Data Structures
+- 🗄️ SQL & PostgreSQL
+- 🌐 JavaScript
+- ⚙️ Backend Development
+- 🚀 Full-Stack Development
+- 🧩 Problem Solving
 
 ---
 
@@ -151,18 +162,22 @@ My development journey is focused on strengthening programming fundamentals and 
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
   <a href="https://github.com/robiulhasan-01/robiulhasan.portfolio">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
+    <img src="https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
   </a>
 </p>
 
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:0F172A&height=120&section=footer" width="100%" alt="Footer">
+  <i>"Great software is built one problem, one solution and one improvement at a time."</i>
 </p>
 
 <p align="center">
-  <b>Building today. Improving tomorrow. 🚀</b>
+  <b>🚀 Learning. Building. Improving.</b>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:0F172A&height=120&section=footer" width="100%" alt="Footer">
 </p>
 
 <p align="center">
